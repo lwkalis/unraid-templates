@@ -1,6 +1,13 @@
 # Unraid templates
 
-Community-maintained Unraid template for the upstream OpenCode container. Not affiliated with OpenCode or Unraid.
+Unraid templates maintained by lwkalis. Not affiliated with Unraid, OpenCode, Apple or Google.
+
+| Template | What it does | Support |
+| --- | --- | --- |
+| [OpenCode](opencode.xml) | Coding agent with a browser interface (upstream image) | [Issues here](https://github.com/lwkalis/unraid-templates/issues) |
+| [icloud-gcal-sync](icloud-gcal-sync.xml) | Copies one iCloud calendar into a Google calendar once a day | [Project issues](https://github.com/lwkalis/icloud-gcal-sync/issues) |
+
+For icloud-gcal-sync, follow the [setup guide in its own repository](https://github.com/lwkalis/icloud-gcal-sync#setup-on-unraid). The rest of this page is about OpenCode.
 
 ![OpenCode](icons/opencode.png)
 
