@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Validate XML
-        run: python3 -c "import xml.etree.ElementTree as E; E.parse('opencode.xml')"
+        run: python3 -c "import glob, xml.etree.ElementTree as E; [E.parse(f) for f in glob.glob('*.xml')]"
       - name: Shell regression tests
         run: sh tests/pair-browser.test.sh
       - name: Pair with pinned upstream container
